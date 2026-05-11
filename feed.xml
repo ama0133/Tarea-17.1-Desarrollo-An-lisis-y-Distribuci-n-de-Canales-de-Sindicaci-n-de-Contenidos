@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Apuntes de Programación: POO</title>
+    <link>
+      https://github.com/ama0133/Tarea-17.1-Desarrollo-An-lisis-y-Distribuci-n-de-Canales-de-Sindicaci-n-de-Contenidos</link>
+    <description>Un canal dedicado a repasar conceptos clave de la Programación Orientada a Objetos.</description>
+    <language>es-es</language>
+
+    <atom:link
+      href="https://raw.githubusercontent.com/ama0133/Tarea-17.1-Desarrollo-An-lisis-y-Distribuci-n-de-Canales-de-Sindicaci-n-de-Contenidos/main/feed.xml"
+      rel="self" type="application/rss+xml" />
+        
+    <item>
+      <title>Dominando la Herencia</title>
+      <link>https://es.wikipedia.org/wiki/Herencia_(inform%C3%A1tica)</link>
+      <guid isPermaLink="true">https://es.wikipedia.org/wiki/Herencia_(inform%C3%A1tica)</guid>
+      <description>La herencia permite que una clase adquiera las propiedades y métodos de otra.
+        Ideal para reutilizar código.</description>
+      <pubDate>Sun, 10 May 2026 10:00:00 +0200</pubDate>
+      <category>Java</category>
+      <author>estudiante@dam.es (Estudiante DAM)</author>
+    </item>
+
+    <item>
+      <title>El poder de las Clases Abstractas</title>
+      <link>https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html</link>
+      <guid isPermaLink="true">https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html</guid>
+      <description>Descubre cómo definir clases que no pueden ser instanciadas directamente, pero
+        que sirven de plantilla para otras.</description>
+      <pubDate>Sun, 10 May 2026 11:30:00 +0200</pubDate>
+      <category>Conceptos Avanzados</category>
+    </item>
+
+    <item>
+      <title>El uso de la palabra reservada 'super'</title>
+      <link>https://docs.oracle.com/javase/tutorial/java/IandI/super.html</link>
+      <guid isPermaLink="true">https://docs.oracle.com/javase/tutorial/java/IandI/super.html</guid>
+      <description>Aprende a invocar constructores y métodos de la clase padre (superclase) para no
+        perder funcionalidad.</description>
+      <pubDate>Sun, 10 May 2026 12:45:00 +0200</pubDate>
+      <category>Sintaxis</category>
+    </item>
+
+    <item>
+      <title>Sobrescritura de métodos (@Override)</title>
+      <link>https://docs.oracle.com/javase/tutorial/java/IandI/override.html</link>
+      <guid isPermaLink="true">https://docs.oracle.com/javase/tutorial/java/IandI/override.html</guid>
+      <description>Cómo modificar el comportamiento de un método heredado de la clase padre para
+        adaptarlo a la clase hija.</description>
+      <pubDate>Sun, 10 May 2026 14:20:00 +0200</pubDate>
+      <category>Polimorfismo</category>
+    </item>
+
+    <item>
+      <title>Preparando el terreno: Interfaces y Colecciones</title>
+      <link>https://docs.oracle.com/javase/8/docs/technotes/guides/collections/overview.html</link>
+      <guid isPermaLink="true">
+        https://docs.oracle.com/javase/8/docs/technotes/guides/collections/overview.html</guid>
+      <description>Un vistazo a lo que viene: ArrayLists, manejo de excepciones y lectura de
+        archivos. El siguiente nivel de la programación.</description>
+      <pubDate>Sun, 10 May 2026 16:00:00 +0200</pubDate>
+      <category>Próximos Pasos</category>
+    </item>
+
+  </channel>
+</rss>
